@@ -19,14 +19,13 @@ brands and closed ecosystems.
 
 ## Our Projects
 
-| Platform | Status |
-|---|---|
-| Android | In development |
-| Wear OS | In development |
-| Linux | In development |
-| Server | In development |
-| macOS | Planned |
-| Windows | Planned |
+| Project | Platform | Status |
+|---|---|---|
+| [PowerMesh-Android](https://github.com/PowerMesh-Project/PowerMesh-Android) | Android / Wear OS | In development |
+| PowerMesh-Linux | Linux | Private development |
+| PowerMesh-Server | Docker / Self-hosted | In development |
+| PowerMesh-macOS | macOS | Planned |
+| PowerMesh-Windows | Windows | Planned |
 
 ## Our Philosophy
 
